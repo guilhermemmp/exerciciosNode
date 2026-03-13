@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "funcao": "Desenvolvedor",
+        "cpf": "123.456.789-00"
+    },
+    {
+        "id": 2,
+        "funcao": "Gerente",
+        "cpf": "987.654.321-00"
+    }
+]
